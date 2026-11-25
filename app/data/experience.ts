@@ -2,131 +2,82 @@ import type { Job } from "@/app/types";
 
 export const jobs: Job[] = [
   {
-    company: "Intuit",
-    logo: "/img/companies/intuit.svg",
-    role: "Senior Full Stack Developer (Contractor)",
-    period: "Sep 2024 - Present",
-    location: "Mountain View, CA (Remote)",
-    desc: "Architected and delivered scalable backend microservices, asynchronous RESTful APIs, and responsive enterprise dashboards using Python (FastAPI, Flask), React 18, Next.js, and TypeScript. Implemented enterprise Retrieval-Augmented Generation (RAG) pipelines with FAISS and Hugging Face transformer embeddings for sub-200ms semantic document retrieval, integrated automated PII sanitization filters, and built real-time WebSocket monitoring dashboards.",
+    company: "Independent Applied Systems & AI Engineering Research",
+    logo: "/img/companies/research.svg",
+    role: "Lead Systems & AI Engineering Researcher",
+    period: "Mar 2024 - Present",
+    location: "Houston, TX (Remote)",
+    desc: "Architected and published a co-invented Indian Patent (IPO App. No. 202541026299) for a 21 CFR Part 11-compliant RBAC and audit-trail platform. Engineered an open-source Enterprise LLM Gateway with sub-20ms OAuth 2.0 / OIDC SSO token verification, an end-to-end Clinical RAG pipeline with FAISS vector retrieval, and high-throughput Java 21 / Spring Boot 3 microservices sustained at 12,000+ req/sec with Dockerized AWS deployments.",
     stack:
-      "Python 3.12, FastAPI, Flask, React 18, Next.js, TypeScript, PostgreSQL, Redis, Celery, FAISS, Hugging Face, Docker, AWS (ECS, S3, RDS), GitHub Actions, Tailwind CSS",
+      "Python 3.12, FastAPI, Java 21, Spring Boot 3.2, React 18, TypeScript, Next.js, PostgreSQL 16, Redis, FAISS, Hugging Face, Docker, AWS ECS Fargate, Terraform, GitHub Actions",
     overview:
-      "Driving full stack development and enterprise AI integration for financial intelligence workflows. Architecting high-throughput FastAPI microservices, contextual RAG pipelines over complex tax and policy documentation, dynamic React analytics interfaces, and asynchronous background worker queues.",
+      "Conducting applied systems and AI engineering research across enterprise identity & access management, clinical AI compliance, and cloud-native infrastructure - resulting in a published Indian patent, open-source reference platforms, and 11 academic citations.",
     highlights: [
       {
-        label: "Asynchronous Microservices & REST APIs",
+        label: "Published Indian Patent - 21 CFR Part 11 RBAC Platform",
         detail:
-          "Engineered high-throughput backend microservices and asynchronous RESTful APIs using Python 3.12 (FastAPI, Flask) and Pydantic, supporting concurrent financial data processing with sub-25ms response latencies.",
+          "Co-invented and filed a fully compliant 21 CFR Part 11 RBAC & audit-trail platform (IPO App. No. 202541026299, published 2025) covering immutable audit logs, role hierarchy enforcement, and electronic signature workflows for clinical and regulated environments.",
       },
       {
-        label: "Enterprise AI & RAG Retrieval Pipelines",
+        label: "Enterprise LLM Gateway & Zero-Trust IAM",
         detail:
-          "Implemented production Retrieval-Augmented Generation (RAG) pipelines using FAISS vector indexing and Hugging Face transformer embeddings, delivering sub-200ms semantic search across enterprise tax, compliance, and policy documentation.",
+          "Engineered an open-source Enterprise LLM Gateway implementing OAuth 2.0 / OIDC multi-tenant SSO with sub-20ms token verification, RBAC policy enforcement, and PII sanitization guardrails - reducing SSO onboarding time by 90%.",
       },
       {
-        label: "Automated PII Protection & LLM Guardrails",
+        label: "Clinical RAG Pipeline & FAISS Semantic Search",
         detail:
-          "Architected LLM integration layers with contextual chunking, structured prompt validation, and automated PII redaction filters ensuring regulatory privacy compliance before vector indexing.",
+          "Built end-to-end Clinical RAG pipelines using FAISS vector indexing and Hugging Face sentence transformers, delivering sub-200ms semantic retrieval across clinical and compliance documentation with automated PII redaction.",
       },
       {
-        label: "Component-Driven React 18 & Next.js Portals",
+        label: "High-Throughput Java 21 & Spring Boot Microservices",
         detail:
-          "Developed dynamic single-page web applications and responsive operational dashboards in React 18, Next.js, TypeScript, and Tailwind CSS with real-time WebSocket state management.",
+          "Architected asynchronous Java 21 / Spring Boot 3.2 microservice APIs and Redis distributed caching proxies sustaining 12,000+ req/sec at sub-15ms P99 latency with zero-downtime AWS ECS Fargate deployments.",
       },
       {
-        label: "Distributed Task Pipelines & Database Optimization",
+        label: "React 18 & Next.js Observability Portals",
         detail:
-          "Designed asynchronous background worker queues using Celery and Redis for non-blocking document ingestion and optimized PostgreSQL queries via SQLAlchemy connection pooling, cutting query latency by 35%.",
+          "Developed full-stack observability portals in React 18, Next.js, and TypeScript with TanStack Query and real-time WebSocket telemetry streams, validated end-to-end with Playwright and Jest suites.",
+      },
+      {
+        label: "Declarative Cloud Automation (AWS + Terraform)",
+        detail:
+          "Architected containerized deployments on AWS (ECS Fargate, RDS PostgreSQL 16, S3, IAM) using Terraform Infrastructure-as-Code and automated GitHub Actions CI/CD pipelines with security scanning gates.",
       },
     ],
     metrics: [
-      "Sub-200ms semantic retrieval across enterprise document repositories",
-      "35% reduction in PostgreSQL database query latency",
-      "85%+ automated test coverage across critical backend APIs and UI components",
-      "No Visa Sponsorship Required (Authorized to Work in US)",
+      "Published Indian Patent - IPO App. No. 202541026299 (2025)",
+      "11 academic citations across published research platforms",
+      "Sub-20ms OAuth 2.0 / OIDC SSO token verification gateway",
+      "12,000+ req/sec sustained throughput at sub-15ms P99 latency",
+      "90% reduction in SSO partner onboarding time",
+      "No Visa Sponsorship Required (Authorized to Work in US - H-4 EAD)",
     ],
     stackList: [
       "Python 3.12",
       "FastAPI",
-      "React 18",
-      "Next.js",
-      "TypeScript",
-      "PostgreSQL",
-      "Redis",
-      "Celery",
-      "FAISS",
-      "Hugging Face",
-      "Docker",
-      "AWS ECS",
-      "Tailwind CSS",
-    ],
-    problemStatement:
-      "Enterprise financial operations required unified semantic search and real-time document intelligence across distributed tax and policy data repositories, while preserving strict PII compliance and sub-second SLA latency.",
-    solutions: [
-      {
-        title: "Enterprise RAG Semantic Search Architecture",
-        desc: "Integrated FAISS vector database with Hugging Face sentence transformers and asynchronous FastAPI endpoints, enabling precise contextual search with automated PII redaction.",
-      },
-      {
-        title: "Real-Time WebSocket Operational Dashboard",
-        desc: "Constructed dynamic React 18 dashboard streaming background Celery worker execution states and financial data ingestion telemetry via bi-directional WebSockets.",
-      },
-    ],
-  },
-  {
-    company: "Independent Research",
-    logo: "/img/companies/research.svg",
-    role: "Lead Systems & Cloud Infrastructure Researcher",
-    period: "Mar 2024 - Present",
-    location: "Houston, TX (Remote)",
-    desc: "Architected asynchronous microservices in Java 21, Spring Boot 3.2, and Python alongside interactive full stack exploratory portals in React 18 and TypeScript with Dockerized AWS deployments.",
-    stack:
-      "Java 21, Spring Boot 3.2, React 18, TypeScript, PostgreSQL 16, Redis, Docker, AWS ECS Fargate, Terraform",
-    overview:
-      "Conducting applied systems research across high-throughput distributed microservices, React single-page analytics interfaces, and cloud-native infrastructure automation.",
-    highlights: [
-      {
-        label: "Java 21 & Spring Boot Microservices",
-        detail:
-          "Architected asynchronous microservice APIs and distributed caching proxies using Java 21, Spring Boot 3.2, and Redis, achieving sub-15ms P99 latency while sustaining 12,000+ req/sec under peak loads.",
-      },
-      {
-        label: "React 18 & TypeScript Portals",
-        detail:
-          "Developed full stack exploratory portals in React 18 and TypeScript with TanStack Query and dynamic vector similarity dashboards, validated with Playwright and Jest suites.",
-      },
-      {
-        label: "Declarative Cloud Automation",
-        detail:
-          "Architected containerized microservices deployments on AWS (ECS Fargate, RDS PostgreSQL 16, S3, IAM) utilizing Terraform Infrastructure-as-Code and automated GitHub Actions CI/CD pipelines.",
-      },
-    ],
-    metrics: [
-      "12,000+ req/sec sustained throughput",
-      "Sub-15ms P99 caching latency",
-      "No Visa Sponsorship Needed",
-    ],
-    stackList: [
       "Java 21",
       "Spring Boot 3.2",
       "React 18",
+      "Next.js",
       "TypeScript",
       "PostgreSQL 16",
       "Redis",
+      "FAISS",
+      "Hugging Face",
       "Docker",
       "AWS ECS",
       "Terraform",
     ],
     problemStatement:
-      "High-throughput enterprise API gateways face severe tail latency degradation under burst traffic, while distributed teams lack real-time observability portals and declarative infrastructure automation.",
+      "Regulated clinical and enterprise environments require patent-grade 21 CFR Part 11 RBAC compliance, sub-second LLM gateway IAM enforcement, and semantic search over sensitive documentation - none available as open-source reference implementations.",
     solutions: [
       {
-        title: "High-Throughput Reactive Microservices",
-        desc: "Engineered non-blocking request pipelines and Redis caching proxies in Java 21 and Spring Boot, bounding P99 latency to sub-15ms.",
+        title: "21 CFR Part 11 RBAC & Audit Platform (Patented)",
+        desc: "Co-invented and filed a patent-grade compliance platform enforcing immutable audit trails, role hierarchy, and electronic signature workflows for regulated clinical environments.",
       },
       {
-        title: "Component-Driven React 18 Observability",
-        desc: "Built responsive single-page portals in React 18 and TypeScript, providing operators with live latency heatmaps and real-time telemetry streams.",
+        title: "Enterprise LLM Gateway with Zero-Trust IAM",
+        desc: "Built open-source OAuth 2.0 / OIDC multi-tenant SSO gateway with sub-20ms verification, RBAC enforcement, and automated PII guardrails for enterprise LLM integrations.",
       },
     ],
   },

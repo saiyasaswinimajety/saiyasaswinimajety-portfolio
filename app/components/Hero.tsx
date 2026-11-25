@@ -5,7 +5,7 @@ import { FlipWords } from "@/app/components/ui/FlipWords";
 
 const ROLES = [
   "Senior Full Stack Developer (Python 3.12, FastAPI & React 18)",
-  "Senior Full Stack Developer @ Intuit (Contractor)",
+  "Published Indian Patent - 21 CFR Part 11 RBAC & IAM Platform",
   "Enterprise AI, RAG & Asynchronous Microservices",
   "Ex-Senior Software Engineer @ Viasat (6 Years Full-Time)",
   "High-Availability Cloud & Distributed Systems",
@@ -147,10 +147,10 @@ export default function Hero() {
             Senior Full Stack Developer with 8+ years shipping mission-critical
             distributed systems, high-performance Python &amp; FastAPI
             microservices, component-driven React and TypeScript portals, and
-            high-availability cloud platforms. Current Senior Full Stack
-            Developer (Contractor) at Intuit and Ex-Senior Software Engineer at
-            Viasat delivering 99.999% availability SLAs across global commercial
-            aviation fleets.
+            high-availability cloud platforms. Published Indian Patent (IPO
+            202541026299) for 21 CFR Part 11 RBAC & IAM. Ex-Senior Software
+            Engineer at Viasat delivering 99.999% availability SLAs across
+            global commercial aviation fleets.
           </p>
         </motion.div>
 

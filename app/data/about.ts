@@ -4,7 +4,7 @@ export const stats: CareerStat[] = [
   {
     value: "8+ Yrs",
     label: "Total Experience",
-    sublabel: "Intuit & Viasat Engineering",
+    sublabel: "Viasat & Applied Research",
     icon: "fa-line-chart",
     href: "#experience",
     highlight: true,

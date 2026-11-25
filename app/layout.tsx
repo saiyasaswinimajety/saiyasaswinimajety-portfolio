@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s - Sai Yasaswini Majety",
   },
   description:
-    "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, high-performance Python 3.12 / FastAPI microservices, React 18 & TypeScript portals, and enterprise cloud architectures. Senior Full Stack Developer (Contractor) at Intuit and Ex-Senior Software Engineer at Viasat (6 years, 2 CEO Bonuses).",
+    "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, high-performance Python 3.12 / FastAPI microservices, React 18 & TypeScript portals, and enterprise cloud architectures. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC. Ex-Senior Software Engineer at Viasat (6 years, 2 CEO Bonuses).",
   keywords: [
     "Sai Yasaswini Majety",
     "Yasaswini Majety",
@@ -31,8 +31,9 @@ export const metadata: Metadata = {
     "Senior Full Stack Developer",
     "Senior Full Stack Engineer",
     "Senior Backend Engineer",
-    "Intuit",
-    "Intuit Senior Full Stack Developer",
+    "Published Indian Patent",
+    "21 CFR Part 11 RBAC",
+    "IPO 202541026299",
     "Python 3.12",
     "FastAPI",
     "React 18",
@@ -81,7 +82,7 @@ export const metadata: Metadata = {
     title:
       "Sai Yasaswini Majety - Senior Full Stack Developer | Enterprise AI & Distributed Systems",
     description:
-      "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 portals, and high-availability cloud platforms. Senior Full Stack Developer (Contractor) at Intuit and Ex-Viasat (6 years, 2 CEO Bonuses).",
+      "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 portals, and high-availability cloud platforms. Published Indian Patent (IPO 202541026299) & Ex-Viasat (6 years, 2 CEO Bonuses).",
     images: [
       {
         url: "/og-image.png",
@@ -96,7 +97,7 @@ export const metadata: Metadata = {
     title:
       "Sai Yasaswini Majety - Senior Full Stack Developer | Enterprise AI & Distributed Systems",
     description:
-      "Senior Full Stack Developer with 8+ years experience. Senior Full Stack Developer (Contractor) at Intuit and Ex-Viasat (6 years, 2 CEO Bonuses), architect of high-availability Python/FastAPI microservices, React 18 portals, and cloud platforms.",
+      "Senior Full Stack Developer with 8+ years experience. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC & IAM. Ex-Viasat (6 years, 2 CEO Bonuses), architect of high-availability Python/FastAPI microservices, React 18 portals, and cloud platforms.",
     images: ["/og-image.png"],
   },
   robots: {
@@ -145,7 +146,7 @@ export default function RootLayout({
               email: "mailto:yasaswini7777@gmail.com",
               jobTitle: "Senior Full Stack Developer",
               description:
-                "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 & TypeScript enterprise web applications, and high-availability cloud platforms. Senior Full Stack Developer (Contractor) at Intuit and Ex-Senior Software Engineer at Viasat.",
+                "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 & TypeScript enterprise web applications, and high-availability cloud platforms. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC. Ex-Senior Software Engineer at Viasat.",
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "Houston",
@@ -174,6 +175,8 @@ export default function RootLayout({
                 "Kubernetes",
                 "OAuth 2.0 & Okta",
                 "TLS/SSL Automation",
+                "21 CFR Part 11 RBAC Compliance",
+                "Indian Patent Co-invention",
               ],
               sameAs: [
                 "https://www.linkedin.com/in/saiyasaswinimajety/",
@@ -182,7 +185,7 @@ export default function RootLayout({
               ],
               worksFor: {
                 "@type": "Organization",
-                name: "Intuit",
+                name: "Independent Applied Systems & AI Engineering Research",
               },
               alumniOf: [
                 {
@@ -192,6 +195,7 @@ export default function RootLayout({
                 },
               ],
               award: [
+                "Published Indian Patent - IPO App. No. 202541026299 (2025)",
                 "1st Place Winner: Viasat IoT Global Hackathon",
                 "Viasat Leadership Commendation: Certificate Automation",
                 "Viasat Engineering Award: OAuth 2.0 Security Migration",
@@ -200,21 +204,15 @@ export default function RootLayout({
               workExperience: [
                 {
                   "@type": "Organization",
-                  name: "Intuit",
+                  name: "Independent Applied Systems & AI Engineering Research",
                   description:
-                    "Senior Full Stack Developer (Contractor) - Enterprise AI, RAG Semantic Search, FastAPI Microservices, React 18 Dashboards",
+                    "Lead Researcher - Published Indian Patent (IPO 202541026299), Enterprise LLM Gateway IAM, Clinical RAG Pipelines, Java 21 / Spring Boot Microservices",
                 },
                 {
                   "@type": "Organization",
                   name: "Viasat Inc.",
                   description:
                     "Senior Software Engineer (Full-Time Direct Hire) - Commercial In-Flight Fleet Telemetry, TLS/SSL Automation Daemon, Zero-Downtime Multi-AZ Cloud Migration",
-                },
-                {
-                  "@type": "Organization",
-                  name: "Independent Applied Systems Research",
-                  description:
-                    "Lead Systems Researcher - Full Stack & Distributed Microservices Architecture",
                 },
               ],
             }),
@@ -230,7 +228,7 @@ export default function RootLayout({
               name: "Sai Yasaswini Majety",
               url: "https://saiyasaswini.me",
               description:
-                "Portfolio of Sai Yasaswini Majety - Senior Full Stack Developer. Senior Full Stack Developer (Contractor) at Intuit and Ex-Viasat (6 years, 2 CEO Bonuses).",
+                "Portfolio of Sai Yasaswini Majety - Senior Full Stack Developer. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC & IAM. Ex-Viasat (6 years, 2 CEO Bonuses).",
               author: {
                 "@type": "Person",
                 name: "Sai Yasaswini Majety",
