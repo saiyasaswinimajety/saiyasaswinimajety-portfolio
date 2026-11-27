@@ -206,7 +206,7 @@ export default function RootLayout({
                   "@type": "Organization",
                   name: "Independent Applied Systems & AI Engineering Research",
                   description:
-                    "Lead Researcher - Published Indian Patent (IPO 202541026299), Enterprise LLM Gateway IAM, Clinical RAG Pipelines, Java 21 / Spring Boot Microservices",
+                    "Independent Researcher (Full-Time) - Published Indian Patent (IPO 202541026299), Enterprise LLM Gateway IAM, Clinical RAG Pipelines, Java 21 / Spring Boot Microservices",
                 },
                 {
                   "@type": "Organization",

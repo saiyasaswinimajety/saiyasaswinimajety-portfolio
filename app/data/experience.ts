@@ -4,7 +4,7 @@ export const jobs: Job[] = [
   {
     company: "Independent Applied Systems & AI Engineering Research",
     logo: "/img/companies/research.svg",
-    role: "Lead Systems & AI Engineering Researcher",
+    role: "Independent Researcher (Full-Time)",
     period: "Mar 2024 - Present",
     location: "Houston, TX (Remote)",
     desc: "Architected and published a co-invented Indian Patent (IPO App. No. 202541026299) for a 21 CFR Part 11-compliant RBAC and audit-trail platform. Engineered an open-source Enterprise LLM Gateway with sub-20ms OAuth 2.0 / OIDC SSO token verification, an end-to-end Clinical RAG pipeline with FAISS vector retrieval, and high-throughput Java 21 / Spring Boot 3 microservices sustained at 12,000+ req/sec with Dockerized AWS deployments.",
