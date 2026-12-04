@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Sai Yasaswini Majety - Senior Full Stack Developer",
     short_name: "Yasaswini Majety",
     description:
-      "Senior Full Stack Developer with 8+ years shipping high-availability distributed systems, Python & FastAPI microservices, React 18 portals, and cloud platforms. Published Indian Patent (IPO 202541026299) & Ex-Viasat.",
+      "Senior Full Stack Developer with 5.7+ years shipping high-availability distributed systems, Python & FastAPI microservices, React 18 portals, and cloud platforms. Published Indian Patent (IPO 202541026299) & Ex-Viasat.",
     start_url: "/",
     display: "standalone",
     background_color: "#091227",

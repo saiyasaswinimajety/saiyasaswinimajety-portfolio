@@ -1,7 +1,7 @@
 # Sai Yasaswini Majety — Portfolio Website
 
 > **Senior Backend & Cloud Infrastructure Engineer**
-> Ex-Senior Software Engineer at Viasat (6+ Years) · Co-Inventor of Published Indian Patent 202541026299 · Commercial In-Flight Aviation Telemetry Platforms
+> Ex-Senior Software Engineer at Viasat (5.7+ Years) · Co-Inventor of Published Indian Patent 202541026299 · Commercial In-Flight Aviation Telemetry Platforms
 
 🌐 **Live Website**: [https://saiyasaswini.me/](https://saiyasaswini.me/)  
 📜 **Indian Patent Verification**: [PatentAssist AI — App No. 202541026299](https://search.patentassist.ai/?mode=smart&office=ipo&q=Modular+Deep+Learning+Architecture+for+Cross-Domain+Transfer+and+Incremental+Learning&patent=202541026299)
@@ -28,7 +28,7 @@
 5. **Featured Projects**: CandEx 2.0 Internal Developer Platform, In-Flight Fleet Telemetry Engine, Modular Deep Learning Adapter Framework, TLS Certificate Automation Engine, and Okta OAuth 2.0 Gateway.
 6. **Patents & Research**: Official gazette scan, filing/publication timeline, and technical abstract for Indian Patent 202541026299.
 7. **Education**: SASTRA Deemed University (B.Tech Electrical & Electronics Engineering, 8.2 CGPA), Dean's Merit Scholarship (Top 3% Cohort), and capstone details.
-8. **Contact & Live Orbital View**: Interactive 3D satellite orbit globe, direct email channel, and relocation availability.
+8. **Contact & Live Orbital View**: Interactive 3D satellite orbit globe, direct email channel, and remote availability.
 
 ---
 

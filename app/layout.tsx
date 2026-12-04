@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s - Sai Yasaswini Majety",
   },
   description:
-    "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, high-performance Python 3.12 / FastAPI microservices, React 18 & TypeScript portals, and enterprise cloud architectures. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC. Ex-Senior Software Engineer at Viasat (6 years, 2 CEO Bonuses).",
+    "Senior Full Stack Developer with 5.7+ years shipping mission-critical distributed systems, high-performance Python 3.12 / FastAPI microservices, React 18 & TypeScript portals, and enterprise cloud architectures. Published Indian Patent (IPO 202541026299) for modular cross-domain deep learning. Ex-Senior Software Engineer at Viasat (5.7+ years, 2 CEO Bonuses).",
   keywords: [
     "Sai Yasaswini Majety",
     "Yasaswini Majety",
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
     title:
       "Sai Yasaswini Majety - Senior Full Stack Developer | Enterprise AI & Distributed Systems",
     description:
-      "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 portals, and high-availability cloud platforms. Published Indian Patent (IPO 202541026299) & Ex-Viasat (6 years, 2 CEO Bonuses).",
+      "Senior Full Stack Developer with 5.7+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 portals, and high-availability cloud platforms. Published Indian Patent (IPO 202541026299) & Ex-Viasat (5.7+ years, 2 CEO Bonuses).",
     images: [
       {
         url: "/og-image.png",
@@ -97,7 +97,7 @@ export const metadata: Metadata = {
     title:
       "Sai Yasaswini Majety - Senior Full Stack Developer | Enterprise AI & Distributed Systems",
     description:
-      "Senior Full Stack Developer with 8+ years experience. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC & IAM. Ex-Viasat (6 years, 2 CEO Bonuses), architect of high-availability Python/FastAPI microservices, React 18 portals, and cloud platforms.",
+      "Senior Full Stack Developer with 5.7+ years experience. Published Indian Patent (IPO 202541026299) for modular cross-domain deep learning. Ex-Viasat (5.7+ years, 2 CEO Bonuses), architect of high-availability Python/FastAPI microservices, React 18 portals, and cloud platforms.",
     images: ["/og-image.png"],
   },
   robots: {
@@ -146,7 +146,7 @@ export default function RootLayout({
               email: "mailto:yasaswini7777@gmail.com",
               jobTitle: "Senior Full Stack Developer",
               description:
-                "Senior Full Stack Developer with 8+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 & TypeScript enterprise web applications, and high-availability cloud platforms. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC. Ex-Senior Software Engineer at Viasat.",
+                "Senior Full Stack Developer with 5.7+ years shipping mission-critical distributed systems, Python & FastAPI microservices, React 18 & TypeScript enterprise web applications, and high-availability cloud platforms. Published Indian Patent (IPO 202541026299) for modular cross-domain deep learning. Ex-Senior Software Engineer at Viasat.",
               address: {
                 "@type": "PostalAddress",
                 addressLocality: "Houston",
@@ -228,7 +228,7 @@ export default function RootLayout({
               name: "Sai Yasaswini Majety",
               url: "https://saiyasaswini.me",
               description:
-                "Portfolio of Sai Yasaswini Majety - Senior Full Stack Developer. Published Indian Patent (IPO 202541026299) for 21 CFR Part 11 RBAC & IAM. Ex-Viasat (6 years, 2 CEO Bonuses).",
+                "Portfolio of Sai Yasaswini Majety - Senior Full Stack Developer. Published Indian Patent (IPO 202541026299) for modular cross-domain deep learning. Ex-Viasat (5.7+ years, 2 CEO Bonuses).",
               author: {
                 "@type": "Person",
                 name: "Sai Yasaswini Majety",

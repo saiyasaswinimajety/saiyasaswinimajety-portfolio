@@ -114,7 +114,7 @@ export default function Contact() {
             <div style={{ marginBottom: "1.5rem" }}>
               <p style={{ ...labelStyle }}>Location & Availability</p>
               <p style={{ color: "#e2e8f0", margin: 0, fontSize: "0.95rem" }}>
-                Houston, TX · Open to Relocation & Remote Roles
+                Houston, TX · Open to 100% US Remote Roles
               </p>
             </div>
 

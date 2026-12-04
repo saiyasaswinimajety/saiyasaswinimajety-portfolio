@@ -2,9 +2,9 @@ import type { AboutCard, CareerStat, Skill } from "@/app/types";
 
 export const stats: CareerStat[] = [
   {
-    value: "8+ Yrs",
-    label: "Total Experience",
-    sublabel: "Viasat & Applied Research",
+    value: "5.7+ Yrs",
+    label: "Full-Time Experience",
+    sublabel: "Viasat + 2018 Internship & Applied Research",
     icon: "fa-line-chart",
     href: "#experience",
     highlight: true,

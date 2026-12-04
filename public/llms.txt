@@ -1,12 +1,12 @@
 # Sai Yasaswini Majety
 
-> Senior Backend & Cloud Infrastructure Engineer with 6+ years shipping production distributed systems, in-flight fleet telemetry engines, and cloud developer platforms. Ex-Senior Software Engineer - I at Viasat (5.7+ years continuous high-impact tenure across 4 progressive roles, 2 promotions, and 2 CEO Performance Bonuses) and co-inventor of published Indian Patent 202541026299. Legally authorized to work in the United States without visa sponsorship.
+> Senior Backend & Cloud Infrastructure Engineer with 5.7+ years shipping production distributed systems, in-flight fleet telemetry engines, and cloud developer platforms. Ex-Senior Software Engineer - I at Viasat (5.7+ years continuous high-impact tenure across 4 progressive roles, 2 promotions, and 2 CEO Performance Bonuses) and co-inventor of published Indian Patent 202541026299. Legally authorized to work in the United States without visa sponsorship.
 
 ## Identity & Professional Links
 
 - Full Name: Sai Yasaswini Majety
 - Role: Senior Backend & Cloud Infrastructure Engineer
-- Current Location: Houston, TX, United States (Open to Remote / Relocation)
+- Current Location: Houston, TX, United States (100% US Remote)
 - Email: yasaswini7777@gmail.com
 - Work Authorization: Authorized to work in the US for any employer. No visa sponsorship needed.
 - Portfolio: https://saiyasaswini.me
@@ -17,7 +17,7 @@
 
 ## Executive Career Highlights
 
-- 6+ Years Distributed Systems & Cloud Platforms: Proven track record architecting backend microservices, real-time in-flight satellite connectivity telemetry, and multi-tenant authorization engines at Viasat serving commercial aviation fleets (including Delta Air Lines).
+- 5.7+ Years Distributed Systems & Cloud Platforms: Proven track record architecting backend microservices, real-time in-flight satellite connectivity telemetry, and multi-tenant authorization engines at Viasat serving commercial aviation fleets (including Delta Air Lines).
 - 4 Progressive Engineering Cadres at Viasat: Rapid merit progression from Software Engineer Intern -> Software Engineer I -> Software Engineer II -> Senior Software Engineer - I across 5.7+ continuous years.
 - Executive Leadership Recognition: Awarded 2 Performance Bonuses by Viasat Chairman & CEO Mark Dankberg, 2 merit promotions, and 9 engineering leadership appreciations (11 formal corporate citations total).
 - Five-Nines Platform SLA (99.999%): Engineered high-availability microservices delivering 99.999% telemetry availability across 1,000+ commercial aircraft.

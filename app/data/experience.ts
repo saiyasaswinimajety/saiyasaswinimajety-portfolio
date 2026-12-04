@@ -14,9 +14,9 @@ export const jobs: Job[] = [
       "Conducting applied systems and AI engineering research across enterprise identity & access management, clinical AI compliance, and cloud-native infrastructure - resulting in a published Indian patent, open-source reference platforms, and 11 academic citations.",
     highlights: [
       {
-        label: "Published Indian Patent - 21 CFR Part 11 RBAC Platform",
+        label: "Published Indian Patent - Modular Cross-Domain Deep Learning",
         detail:
-          "Co-invented and filed a fully compliant 21 CFR Part 11 RBAC & audit-trail platform (IPO App. No. 202541026299, published 2025) covering immutable audit logs, role hierarchy enforcement, and electronic signature workflows for clinical and regulated environments.",
+          "Co-invented a parameter-efficient adapter architecture for cross-domain transfer and incremental learning that prevents catastrophic forgetting while cutting task-specific trainable parameters by ~80% (IPO App. No. 202541026299, published 2025).",
       },
       {
         label: "Enterprise LLM Gateway & Zero-Trust IAM",
@@ -69,11 +69,11 @@ export const jobs: Job[] = [
       "Terraform",
     ],
     problemStatement:
-      "Regulated clinical and enterprise environments require patent-grade 21 CFR Part 11 RBAC compliance, sub-second LLM gateway IAM enforcement, and semantic search over sensitive documentation - none available as open-source reference implementations.",
+      "Regulated clinical and enterprise environments require 21 CFR Part 11 RBAC compliance, sub-second LLM gateway IAM enforcement, and semantic search over sensitive documentation - none available as open-source reference implementations.",
     solutions: [
       {
-        title: "21 CFR Part 11 RBAC & Audit Platform (Patented)",
-        desc: "Co-invented and filed a patent-grade compliance platform enforcing immutable audit trails, role hierarchy, and electronic signature workflows for regulated clinical environments.",
+        title: "21 CFR Part 11 RBAC & Audit Platform (Open Source)",
+        desc: "Built the open-source clinical-order-management-platform enforcing immutable audit trails, role hierarchy, and electronic signature workflows for regulated clinical environments.",
       },
       {
         title: "Enterprise LLM Gateway with Zero-Trust IAM",
